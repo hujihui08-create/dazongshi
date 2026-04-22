@@ -91,7 +91,7 @@ export function Market() {
     : currentData.filter(item =>
         (item.name.includes(searchQuery) || item.spec.includes(searchQuery)) &&
         item.category === selectedCategory &&
-        item.isMain === true
+        (item as any).isMain === true
       );
 
   const handleItemClick = (item: any) => {

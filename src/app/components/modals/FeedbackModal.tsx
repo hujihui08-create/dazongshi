@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, MessageSquare, Send, Image as ImageIcon, CheckCircle } from 'lucide-react';
+import { X, Send, Image as ImageIcon, CheckCircle } from 'lucide-react';
 
 interface FeedbackModalProps {
   isOpen: boolean;

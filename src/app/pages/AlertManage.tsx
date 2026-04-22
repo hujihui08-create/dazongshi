@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Plus, Edit2, Trash2, Bell, AlertTriangle, ChevronRight, Activity, CheckCircle2, Clock } from 'lucide-react';
+import { ArrowLeft, Plus, Edit2, Trash2, Bell, AlertTriangle, Activity, CheckCircle2, Clock } from 'lucide-react';
 import { GlassCard, AnimatedItem } from '../components/design-system';
 import { useNavigate } from 'react-router-dom';
 import { DeleteAlertModal } from '../components/modals/DeleteAlertModal';

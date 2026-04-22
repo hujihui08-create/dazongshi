@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { User, X, Camera, Check } from 'lucide-react';
+import { User, Camera, Check } from 'lucide-react';
 
 interface EditAvatarModalProps {
   isOpen: boolean;
@@ -63,7 +63,7 @@ export function EditAvatarModal({ isOpen, onClose, onConfirm, currentAvatar }: E
     onClose();
   };
 
-  const hasChange = uploadedImage !== (currentAvatar || null) || selectedPreset !== null;
+
 
   return (
     <AnimatePresence>

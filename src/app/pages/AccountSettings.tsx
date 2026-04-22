@@ -25,7 +25,7 @@ export function AccountSettings() {
   const [avatar, setAvatar] = useState<string | null>(null);
   const [phone, setPhone] = useState('138****5678');
   const [wechatBound, setWechatBound] = useState(true);
-  const [wechatNickname, setWechatNickname] = useState('微信用户');
+  const [wechatNickname] = useState('微信用户');
 
   const settingsList = [
     { icon: User, label: '头像', value: avatar ? '[已上传]' : '[默认]', action: () => setShowEditAvatarModal(true) },

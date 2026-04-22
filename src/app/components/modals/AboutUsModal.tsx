@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Info, ChevronRight, Shield, FileText, Mail, Globe, ExternalLink } from 'lucide-react';
+import { X, ChevronRight, Shield, FileText, Mail, Globe } from 'lucide-react';
 
 interface AboutUsModalProps {
   isOpen: boolean;

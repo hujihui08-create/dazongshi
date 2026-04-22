@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { ArrowLeft, Clock, Globe, TrendingUp, BarChart3, FileText, Bell, AlertTriangle } from 'lucide-react';
-import { GlassCard, AnimatedItem, ChangePercent } from '../components/design-system';
+import { GlassCard, AnimatedItem } from '../components/design-system';
 import { useNavigate } from 'react-router-dom';
 
 // 事件数据
